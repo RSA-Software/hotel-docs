@@ -301,6 +301,7 @@ Con **Non adesso** resti sulla scheda senza salvare. Il programma rilegge da sol
 
     La prenotazione resta in archivio, ma non torna attiva. Se serve ancora, usa **Duplica**.
 
+- **Ombrelloni, campi e sale.** Se la prenotazione ne ha, li vedi in **Risorse prenotate**. Annullandola si annullano anche quelli: vedi [Quando il soggiorno cambia](risorse-prenotazioni.md#quando-il-soggiorno-cambia).
 - **Quando cambia il prezzo pattuito.** Una modifica del listino non tocca le prenotazioni già salvate. Il prezzo si rifà solo se cambi il soggiorno (date, camera o tipologia, trattamento, persone, età, listino), se premi **Ricalcola il prezzo** o se esegui il [Ricalcolo prenotazioni](ricalcolo-prenotazioni.md).
 - **Allungare o accorciare il soggiorno in camera.** Il prezzo si rifà su tutte le notti con il listino di oggi; restano solo quelle scritte a mano. In piazzola è diverso: vedi [Quando la prenotazione in piazzola cambia](prenotazione-piazzola-modifiche.md).
 - **Un'altra tipologia, stesso prezzo.** Se nel [Tableau](tableau.md) sposti la prenotazione su una camera di un'altra tipologia, **Calcola come tipologia** si compila da solo con quella prenotata, e il totale resta.

@@ -164,6 +164,12 @@ nav:
       - Camping di HotWin:
           - Arrivi camping: front-office/arrivi-camping.md
           - Aggiorna partenze: front-office/aggiorna-partenze.md
+      - Risorse:
+          - Mappa: front-office/risorse-mappa.md
+          - Planning: front-office/risorse-planning.md
+          - Prenotazioni: front-office/risorse-prenotazioni.md
+          - Configurazione: configurazione/risorse.md
+          - Prezzi delle risorse: configurazione/risorse-tariffe.md
       - Statistiche: front-office/statistiche.md
   - Adempimenti e documenti:
       - adempimenti/index.md

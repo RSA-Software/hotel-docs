@@ -70,6 +70,18 @@ Si vede solo finché ci sono arrivi del vecchio camping da chiudere.
 | [Arrivi camping](arrivi-camping.md) | Gli arrivi del vecchio camping |
 | [Aggiorna partenze](aggiorna-partenze.md) | Aggiornare le date di partenza |
 
+## Risorse
+
+Ombrelloni, lettini, campi, sale e tutto quello che si prenota oltre alle camere.
+
+| Schermata | A che cosa serve |
+| --- | --- |
+| [Mappa risorse](risorse-mappa.md) | La spiaggia disegnata: chi c'è, che cosa è libero, prenotare con un tocco |
+| [Planning risorse](risorse-planning.md) | I giorni degli ombrelloni e le ore di campi e sale |
+| [Prenotazioni risorse](risorse-prenotazioni.md) | L'elenco, con quelle da incassare e da spostare |
+| [Risorse prenotabili](../configurazione/risorse.md) | Creare le risorse e disegnare la mappa |
+| [Prezzi delle risorse](../configurazione/risorse-tariffe.md) | Quanto costano e che cosa è compreso nel soggiorno |
+
 ## Statistiche
 
 [Statistiche](statistiche.md) raccoglie la produzione e gli altri dati di andamento della struttura.

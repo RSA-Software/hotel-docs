@@ -25,6 +25,10 @@ front-office/arrivi-camping	/camping/arrivi-camping-view
 front-office/sostituzione-piazzola	/camping/sostituzione
 front-office/aggiorna-partenze	/camping/aggiorna-partenze
 front-office/trova-veicoli	/camping/trova-veicoli
+front-office/risorse-mappa	/risorse/mappa
+front-office/risorse-planning	/risorse/planning
+front-office/risorse-prenotazioni	/risorse/prenotazioni
+configurazione/risorse	/risorse/configura
 front-office/statistiche	/statistiche/produzione
 adempimenti/questura-e-istat	/ps/questura
 adempimenti/invii-ai-portali	/ps/invii

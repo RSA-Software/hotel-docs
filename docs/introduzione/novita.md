@@ -27,6 +27,31 @@ In preparazione.
     Chi non è amministratore cambia i dati degli altri solo con la **Modifica** su *GESTIONE UTENTI*, e solo di chi non può più di
     lui: vedi [Utenti](../configurazione/utenti.md).
 
+### Ombrelloni, campi e sale
+
+**[Prenoti anche la spiaggia, la piscina, i campi e le sale](../front-office/risorse-mappa.md).**
+È nuova la voce **Risorse** nel menu. Sulla mappa vedi i posti come sono davvero: tocchi quelli liberi, scrivi il cognome o la camera, leggi il
+prezzo e premi **Prenota**. Può prenotare anche chi non dorme in hotel. Per campi e sale c'è il
+[planning a ore](../front-office/risorse-planning.md), e la stampante prepara il foglio del giorno per il bagnino.
+
+**[Seguono l'ospite da sole](../front-office/risorse-prenotazioni.md#quando-il-soggiorno-cambia).**
+Al check-in passano sul suo conto e al cambio di camera vanno con lui. Se parte prima, il programma ti dice quali giorni sono rimasti fuori e li
+libera con un clic; se resta di più, propone di prolungare.
+
+**[Fai pagare chi non dorme in hotel](../front-office/risorse-prenotazioni.md#far-pagare-un-esterno).**
+Apri la prenotazione, premi **Fai pagare** e scegli scontrino o fattura: l'incasso va da solo in prima nota. **Da incassare** elenca chi non ha
+ancora pagato, e sul foglio del giorno il bagnino legge *sì* o *no* accanto a ogni esterno.
+
+**[Si comincia con due domande](../configurazione/risorse.md).**
+Tocchi le icone di quello che hai, scrivi quanti sono e quanto costano: il programma li crea numerati e li mette sulla mappa. I
+[prezzi](../configurazione/risorse-tariffe.md) possono cambiare per periodo, fila, giorno, ospiti ed esterni, e un ombrellone può essere compreso
+nella camera. Finché non crei niente, chi non configura la struttura non vede voci nuove.
+
+!!! warning "Dopo l'aggiornamento abilita chi prenota"
+
+    Dai al gruppo il permesso *RISORSE PRENOTABILI* in [Permessi](../configurazione/permessi.md): **Vista** per guardare e stampare,
+    **Inserimento** per prenotare, **Modifica** per cambiare e annullare.
+
 ### Se hai solo l'hotel, leggi questo
 
 Il campeggio ha portato con sé alcuni cambiamenti che vedi anche tu. Il prezzo di una prenotazione si calcola come prima.

@@ -245,6 +245,7 @@ Per scrivere chi arriva insieme all'ospite scelto usa **Aggiungi**: il primo pos
 
 - L'arrivo si registra anche quando la schedina non è completa o manca un nome: controlla sempre lo stato degli occupanti prima della chiusura del giorno.
 - Dopo il check-in la prenotazione risulta chiusa e le sue notti passano all'arrivo.
+- Ombrelloni, campi e sale dell'ospite sono in **Risorse prenotate**, nella pagina *Generale*: ecco [che cosa succede quando il soggiorno cambia](risorse-prenotazioni.md#quando-il-soggiorno-cambia).
 - Cambiando date, agenzia, trattamento, listino o sconto, la modifica passa agli ospiti che avevano lo stesso valore; chi ne aveva uno diverso lo mantiene.
 - Se cambi solo le date, le notti già pattuite e i supplementi restano al prezzo di allora, anche se intanto è cambiato: i supplementi seguono il nuovo numero di notti.
 - Eliminando un arrivo si tolgono anche i suoi ospiti, le schedine non ancora inviate, i veicoli e gli addebiti automatici. Non si può annullare. La prenotazione da cui è nato torna fra quelle in attesa di arrivo, con la sua camera e il suo prezzo; se intanto la camera è stata data ad altri torna senza camera. Se non c'è più posto, è annullata o ha un altro arrivo, resta chiusa. Un avviso lo dice.

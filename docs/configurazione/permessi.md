@@ -90,10 +90,22 @@ In alto **Gruppo Utenti** e **Cerca** (codice o descrizione della schermata); so
 | [Strutture, CIN e accessi ai portali](strutture-e-accessi.md) | Segnare una camera pulita o da pulire |
 | [Tabelle](tabelle.md), tranne i **Tipi di listino**, e le casse | [Listini nuovi](listini-nuovi.md), [Listino prezzi](listino-prezzi.md), [Stagionalità](stagionalita.md) e [Listino camping](listino-camping.md) |
 | [Tessere dei clienti](listino-piazzole-tessere-stagionali.md) e listino proposto per le piazzole | Prezzi, voci, regole e stagionali del [Listino piazzole](listino-piazzole.md) |
-| [Trattamenti](trattamenti.md), [Trattamenti camping](trattamenti-camping.md), [Supplementi](supplementi.md), [Sconti](sconti.md), [Voci di addebito](voci-di-addebito.md), [Convenzioni](convenzioni.md) | [Agenzie](agenzie.md), [Ospiti](ospiti.md), [Gruppi](gruppi.md) e [Allotment](allotment.md) |
+| [Trattamenti](trattamenti.md), [Trattamenti camping](trattamenti-camping.md), [Supplementi](supplementi.md), [Sconti](sconti.md), [Voci di addebito](voci-di-addebito.md), [Convenzioni](convenzioni.md), [Risorse prenotabili](risorse.md) e i loro [prezzi](risorse-tariffe.md) | [Agenzie](agenzie.md), [Ospiti](ospiti.md), [Gruppi](gruppi.md) e [Allotment](allotment.md) |
 | Collegamento e abbinamenti in [Portali](../front-office/portali.md) | Prenotazioni, invii e prezzi dei [Portali](../front-office/portali.md) |
 
 Chi non ha il permesso apre queste schermate e legge i dati; in alto trova *Solo lettura: serve il permesso Struttura dell'hotel*.
+
+### Il permesso «Risorse prenotabili»
+
+Riguarda ombrelloni, campi, sale e le altre [risorse](risorse.md). Gli amministratori non ne hanno bisogno.
+
+| Operazione | Che cosa permette |
+|---|---|
+| **Vista** | Aprire [mappa](../front-office/risorse-mappa.md), [planning](../front-office/risorse-planning.md) ed [elenco](../front-office/risorse-prenotazioni.md) e stampare il foglio del giorno. Basta al bagnino |
+| **Inserimento** | Prenotare |
+| **Modifica** | Cambiare, spostare e annullare una prenotazione, far pagare gli esterni e mettere fuori servizio una risorsa |
+
+Creare le risorse, disegnare la mappa e scrivere i prezzi dipende invece da *STRUTTURA DELL'HOTEL*.
 
 ### Chi può dare i permessi
 

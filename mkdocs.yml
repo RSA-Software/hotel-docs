@@ -1,0 +1,267 @@
+site_name: Manuale Facile Hotel
+site_description: Manuale utente di Facile Hotel — schermata per schermata
+site_author: R.S.A. S.a.s. di Capizzi, Furnari & C.
+site_url: https://rsa-software.github.io/hotel-docs/   # <-- sostituire con il dominio definitivo
+copyright: © R.S.A. S.a.s. — Tutti i diritti riservati
+
+# ---------------------------------------------------------------------------
+# Repository (mostra il link "Modifica questa pagina" su ogni documento)
+# ---------------------------------------------------------------------------
+repo_url: https://github.com/RSA-Software/hotel-docs
+repo_name: RSA-Software/hotel-docs
+edit_uri: edit/main/docs/
+
+docs_dir: docs
+site_dir: site
+
+# ---------------------------------------------------------------------------
+# Tema
+# ---------------------------------------------------------------------------
+theme:
+  name: material
+  language: it
+  logo: assets/img/logo.png
+  favicon: assets/img/favicon.png
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passa al tema scuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passa al tema chiaro
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs           # le parti del menu come schede in alto
+    - navigation.top
+    - navigation.indexes        # index.md come pagina della sezione
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.action.edit
+    - content.code.copy
+    - content.tooltips
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/guida.js
+
+# Guida contestuale (F1): i rimandi guida/<codice>/ che il programma apre, da guida.yml.
+hooks:
+  - tools/hooks/guida.py
+  - tools/hooks/dati_personali.py
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://www.rsasoftware.it
+      name: rsasoftware.it
+
+# ---------------------------------------------------------------------------
+# Plugin
+# ---------------------------------------------------------------------------
+plugins:
+  - search:
+      lang: it
+      separator: '[\s\-\.]+'
+
+# ---------------------------------------------------------------------------
+# Estensioni Markdown
+# ---------------------------------------------------------------------------
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Collegamento a questa sezione
+      title: In questa pagina
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# ---------------------------------------------------------------------------
+# Struttura del manuale: ricalca il menu di sinistra del programma, voce per
+# voce. Le schede che si aprono da un elenco stanno sotto l'elenco.
+# ---------------------------------------------------------------------------
+nav:
+  - Home: index.md
+  - Guida introduttiva:
+      - introduzione/index.md
+      - Accesso al programma: introduzione/accesso.md
+      - La finestra di lavoro: introduzione/finestra-di-lavoro.md
+      - Prima configurazione: introduzione/prima-configurazione.md
+      - Una giornata in hotel: introduzione/una-giornata.md
+      - Passare da HotWin: introduzione/passare-da-hotwin.md
+      - Convenzioni del manuale: introduzione/convenzioni.md
+      - Novità: introduzione/novita.md
+  - Front office:
+      - front-office/index.md
+      - Home: front-office/home.md
+      - Tableau: front-office/tableau.md
+      - Hotel, villaggio e campeggio insieme: front-office/settori.md
+      - Ricevimento:
+          - Situazione del giorno: front-office/situazione-del-giorno.md
+          - Disponibilità: front-office/disponibilita.md
+          - Conto e partenza: front-office/conto-e-partenza.md
+          - Situazione ristorante: front-office/situazione-ristorante.md
+          - Arrivi e partenze: front-office/arrivi-e-partenze.md
+          - Sostituzione camera: front-office/sostituzione-camera.md
+          - Sostituzione piazzola: front-office/sostituzione-piazzola.md
+          - Trasferimento ospiti: front-office/trasferimento-ospiti.md
+          - Stampe: front-office/stampe.md
+      - Prenotazioni:
+          - Prenotazioni: front-office/prenotazioni.md
+          - Scheda della prenotazione: front-office/prenotazione.md
+          - Prenotare una piazzola: front-office/prenotazione-piazzola.md
+          - Quando la prenotazione in piazzola cambia: front-office/prenotazione-piazzola-modifiche.md
+          - Cambiare alloggio da una data: front-office/cambiare-alloggio.md
+          - Prenotazione con più camere: front-office/prenotazione-piu-camere.md
+          - Assegna piazzole: front-office/assegna-piazzole.md
+          - Contratti stagionali: front-office/contratti-stagionali.md
+          - Contratto: front-office/contratto.md
+          - Rate di un contratto: front-office/contratto-rate.md
+          - Presenze di un contratto: front-office/contratto-presenze.md
+          - Rate dei contratti: front-office/rate-contratti.md
+          - Rinnovo dei contratti: front-office/rinnovo-contratti.md
+          - Opzioni in scadenza: front-office/opzioni-in-scadenza.md
+          - Portali: front-office/portali.md
+          - Proposta fatturazione: front-office/proposta-fatturazione.md
+          - Ricalcolo prenotazioni: front-office/ricalcolo-prenotazioni.md
+      - Arrivi:
+          - Arrivi: front-office/arrivi.md
+          - Scheda dell'arrivo: front-office/arrivo.md
+          - Arrivo in piazzola: front-office/arrivo-piazzola.md
+          - Contatore della corrente: front-office/contatore-corrente.md
+          - Arrivi da prenotazione: front-office/arrivi-da-prenotazione.md
+          - Passanti ed escursionisti: front-office/passanti-ed-escursionisti.md
+          - Trova veicoli: front-office/trova-veicoli.md
+      - Camping di HotWin:
+          - Arrivi camping: front-office/arrivi-camping.md
+          - Aggiorna partenze: front-office/aggiorna-partenze.md
+      - Statistiche: front-office/statistiche.md
+  - Adempimenti e documenti:
+      - adempimenti/index.md
+      - Questura e ISTAT:
+          - Questura e ISTAT: adempimenti/questura-e-istat.md
+          - Invii ai portali: adempimenti/invii-ai-portali.md
+      - Doc. Fiscali:
+          - Fatture: adempimenti/fatture.md
+          - Scheda del documento: adempimenti/documento.md
+          - Ricevute e scontrini: adempimenti/ricevute.md
+          - Riepilogo fatture e ricevute: adempimenti/riepilogo.md
+          - Invio massivo fatture elettroniche: adempimenti/invio-massivo-fatture.md
+          - Cruscotto fatture elettroniche: adempimenti/cruscotto-fatture.md
+          - Corrispettivi non pagati: adempimenti/corrispettivi-non-pagati.md
+          - Contabilizza fatture: adempimenti/contabilizza-fatture.md
+          - Contabilizza ricevute: adempimenti/contabilizza-ricevute.md
+      - Contabilità:
+          - Pagina della contabilità: adempimenti/contabilita.md
+          - Prima nota: adempimenti/prima-nota.md
+          - Fatture elettroniche passive: adempimenti/fatture-passive.md
+          - Fatture elettroniche attive: adempimenti/fatture-attive.md
+          - Gestione cassa: adempimenti/gestione-cassa.md
+          - Scheda cliente: adempimenti/scheda-cliente.md
+          - Scheda fornitore: adempimenti/scheda-fornitore.md
+          - Scheda conto: adempimenti/scheda-conto.md
+          - Stampa delle schede: adempimenti/stampa-schede.md
+          - Liquidazione IVA: adempimenti/liquidazione-iva.md
+          - Ventilazione corrispettivi: adempimenti/ventilazione-corrispettivi.md
+          - Rinumerazione protocolli: adempimenti/rinumerazione-protocolli.md
+          - Elenco clienti e fornitori: adempimenti/elenco-clienti-fornitori.md
+          - Registri e stampe contabili: adempimenti/stampe-contabili.md
+          - Rapporti contabili: adempimenti/rapporti-contabili.md
+          - Statistiche contabili: adempimenti/statistiche-contabili.md
+          - Piano dei conti: adempimenti/piano-dei-conti.md
+          - Causali contabili: adempimenti/causali-contabili.md
+          - Stampa piano dei conti: adempimenti/stampa-piano-dei-conti.md
+      - Scadenze:
+          - Scadenze: adempimenti/scadenze.md
+          - Scheda della scadenza: adempimenti/scadenza.md
+          - Distinte di incasso e pagamento: adempimenti/distinte.md
+          - Stampe dello scadenziario: adempimenti/stampe-scadenziario.md
+          - Elimina scadenze: adempimenti/elimina-scadenze.md
+  - Configurazione:
+      - configurazione/index.md
+      - Struttura:
+          - Camere e tipologie: configurazione/camere-e-tipologie.md
+          - Strutture e accessi: configurazione/strutture-e-accessi.md
+          - Gruppi: configurazione/gruppi.md
+      - Listini:
+          - Guida ai listini:
+              - Come funzionano i listini: configurazione/guida-listini.md
+              - Dal listino stampato al programma: configurazione/listini-passo-passo.md
+              - Casi svolti: configurazione/listini-casi.md
+              - Sei listini veri, tradotti: configurazione/listini-esempi-veri.md
+              - I listini durante l'anno: configurazione/listini-durante-anno.md
+              - Quando il prezzo non torna: configurazione/listini-problemi.md
+          - Listini nuovi: configurazione/listini-nuovi.md
+          - Listino piazzole:
+              - La schermata e il primo listino: configurazione/listino-piazzole.md
+              - Regole e offerte: configurazione/listino-piazzole-regole.md
+              - Esempi completi: configurazione/listino-piazzole-esempi.md
+              - Tessere e stagionali: configurazione/listino-piazzole-tessere-stagionali.md
+          - Listino prezzi: configurazione/listino-prezzi.md
+          - Stagionalità: configurazione/stagionalita.md
+          - Listino camping: configurazione/listino-camping.md
+          - Trattamenti camping: configurazione/trattamenti-camping.md
+          - Trattamenti: configurazione/trattamenti.md
+          - Supplementi: configurazione/supplementi.md
+          - Sconti: configurazione/sconti.md
+          - Voci di addebito: configurazione/voci-di-addebito.md
+      - Agenzie:
+          - Agenzie: configurazione/agenzie.md
+          - Convenzioni: configurazione/convenzioni.md
+          - Allotment: configurazione/allotment.md
+          - Camere su allotment: configurazione/camere-su-allotment.md
+      - Archivi:
+          - Ospiti: configurazione/ospiti.md
+          - Clienti: configurazione/clienti.md
+          - Fornitori: configurazione/fornitori.md
+          - Rubrica: configurazione/rubrica.md
+          - Tabelle: configurazione/tabelle.md
+          - Ditte: configurazione/ditte.md
+          - Banche: configurazione/banche.md
+          - Pagamenti: configurazione/pagamenti.md
+          - Aliquote IVA: configurazione/aliquote-iva.md
+          - Nazionalità: configurazione/nazionalita.md
+          - Comuni: configurazione/comuni.md
+          - Categorie economiche: configurazione/categorie-economiche.md
+          - Categorie rubrica: configurazione/categorie-rubrica.md
+      - Utenti:
+          - Utenti: configurazione/utenti.md
+          - Gruppi utenti: configurazione/gruppi-utenti.md
+          - Permessi: configurazione/permessi.md
+          - Il mio profilo: configurazione/il-mio-profilo.md
+      - Utility:
+          - Ricostruzione tableau: configurazione/ricostruzione-tableau.md
+          - Ricalcolo saldi contabili: configurazione/ricalcolo-saldi.md
+          - Chiusura e riapertura conti: configurazione/chiusura-conti.md
+  - Appendici:
+      - Glossario: appendici/glossario.md
+      - Messaggi a video: appendici/messaggi.md

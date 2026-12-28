@@ -1,0 +1,295 @@
+/* ---------------------------------------------------------------------------
+   Manuale Facile Hotel — personalizzazioni grafiche
+   --------------------------------------------------------------------------- */
+
+/* Screenshot delle maschere: bordo leggero e angoli arrotondati, così le
+   catture con sfondo chiaro non si confondono con la pagina. */
+.md-typeset img[src*="/img/"] {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Etichetta per i campi obbligatori: usare {: .obbligatorio } */
+.md-typeset .obbligatorio {
+  color: var(--md-accent-fg-color);
+  font-weight: 600;
+}
+
+/* Percorso di menu, es. Menu > Anagrafiche > Clienti */
+.md-typeset kbd.percorso {
+  font-family: var(--md-text-font);
+}
+
+/* Collegamento permanente ai titoli: al posto del segno di paragrafo che
+   genera toc (permalink: true) si mostra l'icona a catena del tema. Il
+   carattere resta nel link ma e' reso trasparente; l'icona prende il colore
+   (currentColor) che il tema gia' assegna al link, a riposo e al passaggio. */
+.md-typeset .headerlink {
+  -webkit-text-fill-color: transparent;
+  width: 0.75em;
+  height: 0.75em;
+  overflow: hidden;
+  vertical-align: middle;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10.59 13.41c.41.39.41 1.03 0 1.42-.39.39-1.03.39-1.42 0a5.003 5.003 0 0 1 0-7.07l3.54-3.54a5.003 5.003 0 0 1 7.07 0 5.003 5.003 0 0 1 0 7.07l-1.49 1.49c.01-.82-.12-1.64-.4-2.42l.47-.48a2.98 2.98 0 0 0 0-4.24 2.98 2.98 0 0 0-4.24 0l-3.53 3.53a2.98 2.98 0 0 0 0 4.24m2.82-4.24c.39-.39 1.03-.39 1.42 0a5.003 5.003 0 0 1 0 7.07l-3.54 3.54a5.003 5.003 0 0 1-7.07 0 5.003 5.003 0 0 1 0-7.07l1.49-1.49c-.01.82.12 1.64.4 2.43l-.47.47a2.98 2.98 0 0 0 0 4.24 2.98 2.98 0 0 0 4.24 0l3.53-3.53a2.98 2.98 0 0 0 0-4.24.973.973 0 0 1 0-1.42'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10.59 13.41c.41.39.41 1.03 0 1.42-.39.39-1.03.39-1.42 0a5.003 5.003 0 0 1 0-7.07l3.54-3.54a5.003 5.003 0 0 1 7.07 0 5.003 5.003 0 0 1 0 7.07l-1.49 1.49c.01-.82-.12-1.64-.4-2.42l.47-.48a2.98 2.98 0 0 0 0-4.24 2.98 2.98 0 0 0-4.24 0l-3.53 3.53a2.98 2.98 0 0 0 0 4.24m2.82-4.24c.39-.39 1.03-.39 1.42 0a5.003 5.003 0 0 1 0 7.07l-3.54 3.54a5.003 5.003 0 0 1-7.07 0 5.003 5.003 0 0 1 0-7.07l1.49-1.49c-.01.82.12 1.64.4 2.43l-.47.47a2.98 2.98 0 0 0 0 4.24 2.98 2.98 0 0 0 4.24 0l3.53-3.53a2.98 2.98 0 0 0 0-4.24.973.973 0 0 1 0-1.42'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ---------------------------------------------------------------------------
+   Colori di Facile Hotel: il viola del programma.
+   --------------------------------------------------------------------------- */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #4B3FB5;
+  --md-primary-fg-color--light: #8379E0;
+  --md-primary-fg-color--dark: #352B8C;
+  --md-accent-fg-color: #352B8C;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #4B3FB5;
+  --md-primary-fg-color--light: #8379E0;
+  --md-primary-fg-color--dark: #352B8C;
+  --md-accent-fg-color: #8379E0;
+}
+
+/* ---------------------------------------------------------------------------
+   Home. Il panorama e' quello del tramonto sulle isole; il resto si regola
+   sulla larghezza disponibile, anche nel pannello stretto della guida (F1).
+   --------------------------------------------------------------------------- */
+.md-content:has(.fh-home) .md-content__button {
+  display: none;
+}
+.fh-home {
+  --fh-carta: var(--md-default-bg-color);
+  --fh-bordo: rgba(75, 63, 181, 0.16);
+  container-type: inline-size;
+}
+[data-md-color-scheme="slate"] .fh-home {
+  --fh-tinta: #a79ff0;
+  --fh-carta: rgba(255, 255, 255, 0.04);
+  --fh-bordo: rgba(255, 255, 255, 0.12);
+}
+.fh-home h2 {
+  margin: 2.6rem 0 1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.fh-home h3 {
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+}
+.fh-home .headerlink {
+  display: none;
+}
+
+.fh-eroe {
+  display: flex;
+  align-items: center;
+  min-height: 21rem;
+  padding: 2rem 2.4rem;
+  border-radius: 1rem;
+  background: linear-gradient(90deg, rgba(27, 23, 71, 0.82) 0%, rgba(27, 23, 71, 0.55) 45%, rgba(27, 23, 71, 0) 72%),
+    #1b1747 url("../img/home/panorama.svg") right bottom / cover no-repeat;
+  box-shadow: 0 1rem 2.4rem -1.2rem rgba(27, 23, 71, 0.65);
+  color: #fff;
+}
+.fh-eroe-testo {
+  max-width: 25rem;
+}
+.md-typeset .fh-eroe h1 {
+  margin: 0 0 0.6rem;
+  color: #fff;
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.fh-eroe p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+.fh-cerca {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.1rem 0;
+  padding: 0.65rem 0.9rem;
+  border-radius: 0.6rem;
+  background: #fff;
+  color: #4a4a5e;
+  font-size: 0.74rem;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+.fh-cerca:hover {
+  box-shadow: 0 0 0 3px rgba(255, 208, 138, 0.75);
+}
+.fh-cerca svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: #4b3fb5;
+}
+.md-typeset .fh-eroe .md-button {
+  margin: 0 0.4rem 0.4rem 0;
+  border-color: rgba(255, 255, 255, 0.75);
+  border-radius: 0.5rem;
+  color: #fff;
+  font-size: 0.72rem;
+}
+.md-typeset .fh-eroe .md-button--primary,
+.md-typeset .fh-eroe .md-button:hover {
+  border-color: #ffd08a;
+  background: #ffd08a;
+  color: #1b1747;
+}
+
+.fh-ruoli {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1rem;
+}
+.fh-ruolo {
+  display: flex;
+  flex-direction: column;
+  padding: 1.2rem 1.2rem 1rem;
+  border: 1px solid var(--fh-bordo);
+  border-radius: 0.8rem;
+  background: linear-gradient(180deg, var(--fh-velo), transparent 6rem), var(--fh-carta);
+}
+.fh-verde { --fh-tinta: #1d8a5b; --fh-velo: rgba(47, 180, 124, 0.16); }
+.fh-ambra { --fh-tinta: #b06a00; --fh-velo: rgba(245, 166, 35, 0.18); }
+.fh-viola { --fh-tinta: #4b3fb5; --fh-velo: rgba(75, 63, 181, 0.15); }
+[data-md-color-scheme="slate"] .fh-verde { --fh-tinta: #5fd6a2; }
+[data-md-color-scheme="slate"] .fh-ambra { --fh-tinta: #ffc36b; }
+[data-md-color-scheme="slate"] .fh-viola { --fh-tinta: #a79ff0; }
+.fh-ruolo h3 svg {
+  fill: var(--fh-tinta);
+}
+.md-typeset .fh-ruolo ul {
+  flex: 1;
+  margin: 0;
+  list-style: none;
+}
+.md-typeset .fh-ruolo ul li {
+  margin: 0;
+  border-bottom: 1px solid var(--fh-bordo);
+}
+.md-typeset .fh-ruolo ul li a {
+  display: block;
+  padding: 0.42rem 0;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .fh-ruolo ul li a:hover {
+  color: var(--fh-tinta);
+}
+.md-typeset .fh-altro {
+  color: var(--fh-tinta, var(--md-typeset-a-color));
+  font-weight: 700;
+}
+.fh-altro::after {
+  content: " \2192";
+}
+
+.fh-vetrina {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  align-items: center;
+  gap: 2rem;
+  margin: 0 0 1.8rem;
+}
+.fh-vetrina > p {
+  margin: 0;
+}
+.md-typeset .fh-vetrina img {
+  display: block;
+  border-radius: 0.6rem;
+  box-shadow: 0 0.8rem 2rem -0.8rem rgba(27, 23, 71, 0.45);
+  transition: transform 0.2s;
+}
+.md-typeset .fh-vetrina a:hover img {
+  transform: translateY(-3px);
+}
+.fh-inversa {
+  grid-template-columns: 1.7fr 1fr;
+}
+.fh-inversa > div {
+  order: 2;
+}
+
+.md-typeset .fh-passi ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: passo;
+}
+[dir="ltr"] .md-typeset .fh-passi ol li {
+  margin: 0;
+  padding-top: 0.8rem;
+  border-top: 3px solid var(--md-primary-fg-color--light);
+  font-size: 0.74rem;
+  counter-increment: passo;
+}
+.md-typeset .fh-passi li strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.86rem;
+}
+.fh-passi li strong::before {
+  content: counter(passo) ". ";
+}
+
+.fh-rimandi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.8rem;
+  margin-top: 2.2rem;
+}
+.md-typeset .fh-rimandi p {
+  margin: 0;
+}
+.md-typeset .fh-rimandi a {
+  display: block;
+  height: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 0.6rem;
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 0.72rem;
+}
+.md-typeset .fh-rimandi a:hover {
+  box-shadow: inset 0 0 0 1px var(--md-primary-fg-color--light);
+}
+
+@container (max-width: 700px) {
+  .fh-eroe {
+    min-height: 0;
+    padding: 1.6rem 1.4rem 9.5rem;
+    background: linear-gradient(180deg, rgba(27, 23, 71, 0.85) 0%, rgba(27, 23, 71, 0.6) 62%, rgba(27, 23, 71, 0) 88%),
+      #1b1747 url("../img/home/panorama.svg") right bottom / auto 100% no-repeat;
+  }
+  .md-typeset .fh-eroe h1 {
+    font-size: 1.7rem;
+  }
+  .fh-vetrina,
+  .fh-inversa {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+  .fh-inversa > div {
+    order: 0;
+  }
+}
+@container (min-width: 480px) and (max-width: 700px) {
+  .fh-ruolo:last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .fh-vetrina img {
+    transition: none;
+  }
+}

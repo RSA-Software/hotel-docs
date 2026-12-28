@@ -56,7 +56,7 @@ Cliccando una barra si apre a lato il riepilogo: numero della prenotazione o del
 
 ### La scheda della camera
 
-Cliccando il numero di una camera vedi lo stato delle pulizie, chi c'è **Adesso** e il **Prossimo arrivo**.
+Cliccando il numero di una camera vedi lo stato delle pulizie, chi c'è **Adesso** e il **Prossimo arrivo**. Se oggi è fuori servizio, al posto di *Libera* c'è scritto **Fuori servizio**.
 
 ## Campi e indicatori
 
@@ -98,7 +98,8 @@ Cliccando il numero di una camera vedi lo stato delle pulizie, chi c'è **Adesso
 | **Apri allotment** | Apre l'allotment a cui è riservata la camera |
 | **Libera la camera** | Toglie la chiusura per allotment, dopo conferma |
 | **Segna pronta**, **Segna da pulire** | Cambia lo stato delle pulizie della camera |
-| **Fuori servizio**, **Rimetti in servizio** | Toglie la camera dalla vendita o la rimette |
+| **Fuori servizio** | Toglie la camera dalla vendita nelle notti che indichi |
+| **Rimetti in servizio** | Nella scheda della camera, accanto a ogni periodo di fuori servizio: la camera torna in vendita da stanotte |
 | **Prenota da oggi** | Inizia una prenotazione sulla camera da oggi; è spento se la camera è occupata o fuori servizio |
 
 I comandi del soggiorno si trovano nella scheda laterale e nel menu del tasto destro. Il doppio clic su una barra apre direttamente la maschera completa.
@@ -162,7 +163,14 @@ Per molte piazzole insieme è più veloce [Assegna piazzole](assegna-piazzole.md
 
 1. Clicca il numero della camera.
 2. Premi **Fuori servizio**.
-3. La camera è a righe rosa per tutto il periodo. Resta così finché non premi **Rimetti in servizio**: non si indicano date.
+3. Scrivi la prima e l'ultima notte in **Dalla notte del** e **Alla notte del**, e il **Motivo**. Senza la seconda data la camera resta fuori
+   servizio finché non la rimetti in servizio.
+4. Premi **Metti fuori servizio**. In quelle notti la camera è a righe rosa e non si prenota; prima e dopo si vende come sempre.
+
+Se nel periodo c'è già una prenotazione o un ospite, il programma dice quale: spostalo in un'altra camera e ripeti. Se la camera è occupata,
+la prima data proposta è il giorno in cui l'ospite parte.
+
+Per finire prima, apri la scheda della camera e premi **Rimetti in servizio** accanto al periodo. Le notti già passate restano segnate.
 
 ### Trovare un ospite
 
@@ -191,7 +199,9 @@ sigla del villaggio si sceglie in [Camere e tipologie](../configurazione/camere-
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *La camera &lt;numero&gt; è già occupata da &lt;ospite&gt; in quelle date* | Le notti scelte non sono tutte libere | Scegli un'altra camera o altre date |
-| *La camera &lt;numero&gt; è fuori servizio* | La camera è tolta dalla vendita | Rimettila in servizio dalla sua scheda, o scegline un'altra |
+| *La camera &lt;numero&gt; è fuori servizio*, con le date e il motivo se ci sono | La camera è tolta dalla vendita in quelle notti | Rimettila in servizio dalla sua scheda, o scegline un'altra |
+| *La camera &lt;numero&gt; è già fuori servizio dal &lt;data&gt; al &lt;data&gt;* | Il periodo che scrivi si sovrappone a un altro | Cambia le date, o rimetti prima in servizio la camera |
+| *Il fuori servizio finisce prima di cominciare: controlla le date* | Le due date sono invertite | Correggile |
 | *La camera &lt;numero&gt; è occupata la notte del &lt;data&gt; (&lt;movimento&gt;)* | Nel frattempo la camera è stata presa, anche da un'altra postazione | Scegli un'altra camera |
 | *La prenotazione n. &lt;numero&gt;/&lt;anno&gt; è bloccata: togli il blocco per cambiare camera.* (o *piazzola*) | La camera è promessa al cliente | Apri la prenotazione e togli il blocco |
 | *Tipologia &lt;codice&gt; esaurita la notte del &lt;data&gt;: &lt;n&gt; camere impegnate su &lt;n&gt;* | Le prenotazioni della tipologia hanno raggiunto le camere esistenti | Cambia date o tipologia, oppure sposta altre prenotazioni |

@@ -64,6 +64,10 @@ assegni sempre la camera i numeri sono gli stessi di prima.
 **[Chi è senza camera si vede nel Tableau](../front-office/tableau.md).**
 Sta nella riga *Senza numero*, in fondo alla sua tipologia. Trascina la barra su una camera per assegnarla.
 
+**[Il fuori servizio ha le date e il motivo](../front-office/tableau.md#mettere-una-camera-fuori-servizio).**
+Dal **Tableau** indichi le notti in cui la camera non si può usare: in quelle non si prenota, nelle altre si vende come sempre. Prima
+la camera spariva da tutte le date finché non la rimettevi in servizio. Le camere già segnate restano com'erano.
+
 **[Chi è senza camera si vede anche nella Situazione del giorno](../front-office/situazione-del-giorno.md).**
 È in fondo alla colonna, con *Senza camera*, e conta fra arrivi, ospiti in casa e partenze. Con **Assegna** gli dai la camera: vedi solo
 quelle libere per tutto il soggiorno. C'è anche nella stampa, dove una camera che cambia ospite in giornata ha due righe.

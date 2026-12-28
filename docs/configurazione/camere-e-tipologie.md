@@ -208,6 +208,9 @@ Prenotazioni, soggiorni e conti restano collegati alla camera e mostrano il nume
 2. Spunta **Fuori servizio**.
 3. Premi **Salva**. In elenco la camera è *Fuori servizio* e non conta più fra quelle disponibili.
 
+Così la camera è fuori servizio senza date, finché non togli la spunta. Per fermarla solo in certe notti usa il
+[Tableau](../front-office/tableau.md#mettere-una-camera-fuori-servizio).
+
 ### Togliere una camera che non usi più
 
 1. Sposta le prenotazioni future in un'altra camera.

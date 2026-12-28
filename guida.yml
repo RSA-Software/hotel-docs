@@ -38,6 +38,7 @@ risorse-mappa: front-office/risorse-mappa.md
 risorse-planning: front-office/risorse-planning.md
 risorse-prenotazioni: front-office/risorse-prenotazioni.md
 risorse-configura: configurazione/risorse.md
+chiusura-economica: front-office/chiusura-economica.md
 statistiche: front-office/statistiche.md
 statistiche.incassi: front-office/statistiche.md#previsione-incassi
 statistiche.giorno: front-office/statistiche.md#produzione-del-giorno

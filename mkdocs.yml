@@ -12,6 +12,9 @@ repo_name: RSA-Software/hotel-docs
 edit_uri: edit/main/docs/
 
 docs_dir: docs
+# Pagina pronta ma fuori dal menu finché la schermata non è nel menu del programma
+not_in_nav: |
+  /front-office/chiusura-economica.md
 site_dir: site
 
 # ---------------------------------------------------------------------------

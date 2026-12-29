@@ -85,7 +85,7 @@ Con un prezzo **a giornata** o **a persona** si paga una giornata sola, quella i
 
 Con un prezzo **all'ora** si pagano tutte le ore: a 50 euro, dalle 22:00 alle 02:00 sono 200 euro.
 
-Gli extra **al giorno** si contano invece su tutti e due i giorni.
+Gli extra seguono la stessa regola: un proiettore a 20 euro **al giorno** costa 20 euro, uno **all'ora** si paga per tutte le ore.
 
 ### Un ombrellone compreso per camera
 

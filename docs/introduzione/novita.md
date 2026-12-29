@@ -45,7 +45,7 @@ ancora pagato, e sul foglio del giorno il bagnino legge *sì* o *no* accanto a o
 **[Si comincia con due domande](../configurazione/risorse.md).**
 Tocchi le icone di quello che hai, scrivi quanti sono e quanto costano: il programma li crea numerati e li mette sulla mappa. I
 [prezzi](../configurazione/risorse-tariffe.md) possono cambiare per periodo, fila, giorno, ospiti ed esterni, e un ombrellone può essere compreso
-nella camera. Una festa in sala che finisce entro le 6 del mattino paga una giornata sola. Finché non crei niente, chi non configura la struttura non vede voci nuove.
+nella camera. Una festa in sala che finisce entro le 6 del mattino paga una giornata sola, extra compresi. Finché non crei niente, chi non configura la struttura non vede voci nuove.
 
 !!! warning "Dopo l'aggiornamento abilita chi prenota"
 

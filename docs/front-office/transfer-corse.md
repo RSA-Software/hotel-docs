@@ -160,14 +160,14 @@ Sul foglio non ci sono prezzi né costi.
 | *La corsa è ancora da confermare* | La corsa è solo una richiesta | Aprila e salvala, poi fai pagare |
 | *Si uniscono solo corse dello stesso giorno, per lo stesso luogo e nello stesso verso* | Le due corse non vanno insieme | Lasciale separate |
 | *I seggiolini non possono essere più delle persone* | Hai scritto un numero troppo alto | Correggi **Seggiolini** o **Persone** |
-| *&lt;Nome&gt; ha un transfer prenotato (&lt;corsa&gt;): annullalo prima* | Elimini un soggiorno che ha ancora una corsa | Annulla la corsa, poi elimina |
+| *&lt;Nome&gt; ha un transfer prenotato (&lt;corsa&gt;): annullalo prima* | Elimini un soggiorno o una prenotazione che ha ancora una corsa | Annulla la corsa, poi elimina |
 | *Quello che hai scritto non è ancora salvato.* | Stai chiudendo una corsa, o la linguetta che la contiene, senza averla salvata | Premi **Lascia** per rinunciare, altrimenti torna e salva |
 | *La corsa è stata modificata da un altro utente: riaprila e riscrivi le tue modifiche* | Un collega ha salvato prima di te | Chiudi, riapri e ripeti la modifica |
 
 ## Note
 
 - Chi aveva già un prezzo lo tiene, anche se il volo ritarda o il listino cambia. Il prezzo si rifà se cambiano persone, bagagli o luogo.
-- Se si annulla l'ultimo cliente, si annulla anche la corsa: mezzo e autista tornano liberi.
+- Se si annulla l'ultimo cliente, si annulla anche la corsa: mezzo e autista tornano liberi. Se riprendi il cliente, riprende anche la corsa.
 - Il programma prepara i messaggi, ma non ne manda nessuno da solo.
 
 ## Vedi anche

@@ -75,7 +75,7 @@ A sinistra l'elenco, con la ricerca per codice o nome; a destra la scheda della 
 | *Indica l'aliquota IVA della voce* | Manca l'aliquota | Sceglila |
 | *Il reparto &lt;codice&gt; non esiste* / *L'aliquota IVA &lt;codice&gt; non esiste* | Codice non in archivio | Sceglilo di nuovo |
 | *Manca il codice* / *Manca la descrizione* | Campo vuoto | Compilalo |
-| *Non si può eliminare &lt;codice&gt;: compare in &lt;n&gt; &lt;documenti&gt;* | Usata da trattamenti, sconti, convenzioni, supplementi, addebiti dei clienti o tipologie di camera | Lasciala in archivio |
+| *Non si può eliminare &lt;codice&gt;: compare in &lt;n&gt; &lt;documenti&gt;* | Usata da trattamenti, sconti, convenzioni, supplementi, addebiti dei clienti, tipologie di camera, risorse prenotabili o luoghi dei transfer | Lasciala in archivio |
 
 ## Note
 

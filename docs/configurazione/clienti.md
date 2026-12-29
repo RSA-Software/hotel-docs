@@ -85,6 +85,7 @@ L'azienda che paga il soggiorno del dipendente chiede la fattura: crei il client
 | *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un'altra postazione ha usato il codice proposto | Niente: prendi nota del codice nuovo |
 | *&lt;fornitore&gt; La cancellazione può compromettere il corretto funzionamento sugli altri esercizi! Vuoi continuare?* | Conferma di **Elimina** | **Elimina** o **Annulla** |
 | *Non è possibile eliminare il record.* | Il cliente è usato | Non si cancella |
+| *Non è possibile eliminare il record: è ancora usato in Prenotazioni delle Risorse (&lt;numero&gt;/&lt;anno&gt;).* (o *Transfer*) | Il cliente ha prenotato una risorsa o un transfer: fra parentesi c'è quale | Non si cancella |
 | *Nessun cliente da esportare.* | **Esp. Excel** con elenco vuoto | Togli filtri o ricerca |
 | *Il record è stato modificato da un altro nodo della rete.* | Un'altra postazione ha salvato nel frattempo | Riapri la scheda |
 

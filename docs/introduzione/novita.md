@@ -65,6 +65,10 @@ cliente in italiano o in inglese. Da qui fai pagare anche chi non dorme in hotel
 **[Controlli le fatture di taxi e NCC](../front-office/transfer-vettori.md).**
 Costo, ricavo e margine di ogni corsa, solo per chi ha il permesso.
 
+**[Se una voce non si può eliminare, leggi dove è usata](../configurazione/transfer.md#controlli-e-messaggi).**
+Vale per risorse, aree, luoghi, mezzi, autisti e per i clienti, i fornitori e le voci di addebito che usano: il messaggio dice il numero della
+prenotazione o della corsa.
+
 !!! warning "Dopo l'aggiornamento abilita chi organizza le corse"
 
     Dai al gruppo il permesso *TRANSFER* in [Permessi](../configurazione/permessi.md), e *COSTI E MARGINI DEI TRANSFER* solo a chi deve vedere quanto

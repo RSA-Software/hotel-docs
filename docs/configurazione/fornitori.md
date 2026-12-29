@@ -81,6 +81,7 @@ La lavanderia cambia banca: apri la sua scheda, scegli **Banca** e **Pagamento**
 | *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un'altra postazione ha usato il codice proposto | Niente: prendi nota del codice nuovo |
 | *&lt;fornitore&gt; La cancellazione può compromettere il corretto funzionamento sugli altri esercizi! Vuoi continuare?* | Conferma di **Elimina** | **Elimina** o **Annulla** |
 | *Non è possibile eliminare il record.* | Il fornitore è usato | Non si cancella |
+| *Non è possibile eliminare il record: è ancora usato in Autisti e Vettori (&lt;numero&gt;).* | Il fornitore è collegato a un vettore dei [transfer](transfer.md) | Togli il collegamento dalla scheda del vettore, poi riprova |
 | *Il record è stato modificato da un altro nodo della rete.* | Salvataggio concorrente | Riapri la scheda |
 
 ## Note

@@ -100,7 +100,7 @@ vettori**, ognuna con l'elenco a sinistra e i dati a destra.
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *Valgono due prezzi diversi &lt;caso&gt;: va corretto il listino* | Due righe valgono per lo stesso giorno e le stesse persone | Cambia il periodo o il numero di persone di una delle due |
-| *Ha già delle corse e non si può eliminare: mettilo non più in uso* | Quel luogo, mezzo o autista è già stato usato | Spunta **Non più in uso** |
+| *Ha già delle corse (n. &lt;numero&gt;/&lt;anno&gt;) e non si può eliminare: mettilo non più in uso* | Quel luogo, mezzo o autista è già stato usato: fra parentesi c'è una delle sue corse | Spunta **Non più in uso** |
 | *Il listino è stato modificato da un altro utente: riaprilo e riscrivi le tue modifiche* | Un collega ha salvato prima di te | Riapri e ripeti la modifica |
 | *Non hai il permesso di cambiare i costi dei vettori* | Manca la **Modifica** su *COSTI E MARGINI DEI TRANSFER* | Chiedila a chi gestisce i permessi |
 

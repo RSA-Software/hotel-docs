@@ -126,7 +126,8 @@ In **Altre opzioni**:
 | *Così piccola lascia fuori delle risorse: spostale prima* | Stai rimpicciolendo l'area | Sposta i posti, poi riduci |
 | *In quei giorni è prenotata* | Stai mettendo fuori servizio una risorsa con prenotazioni | Conferma, poi sposta quelle prenotazioni |
 | *&lt;Categoria&gt;: ci sono prenotazioni fino al &lt;data&gt;. Il modo di prenotare non si può cambiare* | Passi da giornata a ore, o viceversa, con prenotazioni future | Crea una categoria nuova |
-| *Ha già delle prenotazioni e non si può eliminare: mettila non più in uso* | La risorsa ha una storia | Spunta **Non più in uso** |
+| *Ha già delle prenotazioni (n. &lt;numero&gt;/&lt;anno&gt;) e non si può eliminare: mettila non più in uso* | La risorsa ha una storia: fra parentesi c'è una delle sue prenotazioni | Spunta **Non più in uso** |
+| *La categoria &lt;nome&gt; ha ancora delle risorse (&lt;numero&gt;): non si può eliminare* (o *L'area*) | Ci sono ancora posti di quella categoria o in quell'area: fra parentesi ce n'è uno | Eliminali o spostali, poi riprova |
 | *Prezzi di &lt;categoria&gt;. Le righe &lt;numero&gt; e &lt;numero&gt; valgono tutte e due per &lt;giorno&gt;: le loro fasce orarie si accavallano* | A ore, le fasce scritte adesso hanno minuti in comune e ognuna ha il suo prezzo | Fai cominciare una fascia quando finisce l'altra |
 | *La fascia &lt;nome&gt; ha una tariffa: togli prima quella* | La fascia è usata nei prezzi | Togli prima la riga in [Prezzi](risorse-tariffe.md) |
 | *&lt;Categoria&gt; è stata modificata da un altro utente: riapri e riscrivi le tue modifiche* | Un collega ha salvato prima di te | Riapri e ripeti la modifica |

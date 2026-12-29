@@ -78,6 +78,15 @@ dentro l'altra, il programma non sceglie: le segna in rosso e non salva.
 Sette giorni di fila, sullo stesso posto, prendono il prezzo a settimana se c'è. I giorni che restano si pagano a giornata. Con 10 giorni, 60 euro al
 giorno e 350 a settimana, il conto è 350 + 3 × 60 = **530 euro**. La settimana prende il prezzo del suo primo giorno.
 
+### La festa che finisce dopo la mezzanotte
+
+Con un prezzo **a giornata** o **a persona** si paga una giornata sola, quella in cui la festa comincia, se finisce entro le 6 del mattino. Una sala a
+300 euro al giorno, presa sabato dalle 22:00 alle 02:00, costa 300 euro. Se finisce dopo le 6, si paga anche il giorno dopo.
+
+Con un prezzo **all'ora** si pagano tutte le ore: a 50 euro, dalle 22:00 alle 02:00 sono 200 euro.
+
+Gli extra **al giorno** si contano invece su tutti e due i giorni.
+
 ### Un ombrellone compreso per camera
 
 1. In *Comprese nel soggiorno* premi **Compresa**.

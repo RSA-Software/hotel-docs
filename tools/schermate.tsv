@@ -29,6 +29,9 @@ front-office/risorse-mappa	/risorse/mappa
 front-office/risorse-planning	/risorse/planning
 front-office/risorse-prenotazioni	/risorse/prenotazioni
 configurazione/risorse	/risorse/configura
+front-office/transfer-corse	/transfer/corse
+front-office/transfer-vettori	/transfer/vettori
+configurazione/transfer	/transfer/configura
 front-office/statistiche	/statistiche/produzione
 adempimenti/questura-e-istat	/ps/questura
 adempimenti/invii-ai-portali	/ps/invii

@@ -173,6 +173,10 @@ nav:
           - Prenotazioni: front-office/risorse-prenotazioni.md
           - Configurazione: configurazione/risorse.md
           - Prezzi delle risorse: configurazione/risorse-tariffe.md
+      - Transfer:
+          - Corse del giorno: front-office/transfer-corse.md
+          - Riepilogo vettori: front-office/transfer-vettori.md
+          - Configurazione: configurazione/transfer.md
       - Statistiche: front-office/statistiche.md
   - Adempimenti e documenti:
       - adempimenti/index.md

@@ -39,6 +39,9 @@ risorse-planning: front-office/risorse-planning.md
 risorse-prenotazioni: front-office/risorse-prenotazioni.md
 risorse-configura: configurazione/risorse.md
 chiusura-economica: front-office/chiusura-economica.md
+transfer-corse: front-office/transfer-corse.md
+transfer-vettori: front-office/transfer-vettori.md
+transfer-configura: configurazione/transfer.md
 statistiche: front-office/statistiche.md
 statistiche.incassi: front-office/statistiche.md#previsione-incassi
 statistiche.giorno: front-office/statistiche.md#produzione-del-giorno

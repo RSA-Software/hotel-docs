@@ -107,6 +107,19 @@ Riguarda ombrelloni, campi, sale e le altre [risorse](risorse.md). Gli amministr
 
 Creare le risorse, disegnare la mappa e scrivere i prezzi dipende invece da *STRUTTURA DELL'HOTEL*.
 
+### I permessi «Transfer» e «Costi e margini dei transfer»
+
+Riguardano le [corse](../front-office/transfer-corse.md) da e per aeroporti, stazioni e porti. Gli amministratori non ne hanno bisogno.
+
+| Operazione su *TRANSFER* | Che cosa permette |
+|---|---|
+| **Vista** | Vedere le corse e preparare il foglio per chi guida |
+| **Inserimento** | Aggiungere una corsa |
+| **Modifica** | Cambiarla, assegnarla, annullarla e far pagare gli esterni |
+
+Senza *COSTI E MARGINI DEI TRANSFER* nessuna schermata mostra quanto chiedono taxi e NCC, e il [Riepilogo vettori](../front-office/transfer-vettori.md) non compare.
+Luoghi, mezzi e autisti dipendono da *STRUTTURA DELL'HOTEL*.
+
 ### Chi può dare i permessi
 
 - L'utente *ADMIN* e chi ha **Abilita Amministrazione Web** nella scheda [utente](utenti.md) possono tutto.

@@ -52,6 +52,24 @@ nella camera. Finché non crei niente, chi non configura la struttura non vede v
     Dai al gruppo il permesso *RISORSE PRENOTABILI* in [Permessi](../configurazione/permessi.md): **Vista** per guardare e stampare,
     **Inserimento** per prenotare, **Modifica** per cambiare e annullare.
 
+### Transfer
+
+**[Organizzi le corse da e per aeroporti, stazioni e porti](../front-office/transfer-corse.md).**
+È nuova la voce **Transfer** nel menu. Dalla scheda della prenotazione o dell'arrivo premi **Arrivo** o **Partenza**, scegli il luogo, scrivi l'ora e
+confermi: il prezzo si calcola e al check-in va sul conto. Un importo scritto in prenotazione non ci va mai da solo: scegli tu se è già addebitato.
+
+**[Vedi la giornata e scegli chi guida](../front-office/transfer-corse.md).**
+Tutte le corse in ordine di orario, con autista e mezzo. Il programma avvisa se sono già in viaggio, prepara il foglio per l'autista e la conferma per il
+cliente in italiano o in inglese. Da qui fai pagare anche chi non dorme in hotel.
+
+**[Controlli le fatture di taxi e NCC](../front-office/transfer-vettori.md).**
+Costo, ricavo e margine di ogni corsa, solo per chi ha il permesso.
+
+!!! warning "Dopo l'aggiornamento abilita chi organizza le corse"
+
+    Dai al gruppo il permesso *TRANSFER* in [Permessi](../configurazione/permessi.md), e *COSTI E MARGINI DEI TRANSFER* solo a chi deve vedere quanto
+    chiedono i vettori.
+
 ### Se hai solo l'hotel, leggi questo
 
 Il campeggio ha portato con sé alcuni cambiamenti che vedi anche tu. Il prezzo di una prenotazione si calcola come prima.
